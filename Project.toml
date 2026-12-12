@@ -1,0 +1,17 @@
+name = "SaltPileApp"
+uuid = "5a17b11e-2c3d-4e5f-8a9b-0c1d2e3f4a5b"
+version = "0.1.0"
+
+[deps]
+GLMakie = "e9467ef8-e4e7-5192-8a1a-b1aee30e663a"
+LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
+Makie = "ee78f7c6-11fb-53f2-987a-cfe4a2b5a57a"
+Printf = "de0858da-6303-5e67-8744-51eddeeeb8d7"
+Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
+
+[compat]
+GLMakie = "0.13.17"
+LinearAlgebra = "1.13.0"
+Makie = "0.24.17"
+Printf = "1.11.0"
+Random = "1.11.0"

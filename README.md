@@ -5,6 +5,14 @@
 
 ![正方形の板にできる塩山](saltpile_square.gif)
 
+## ダウンロード
+
+**[塩山シミュレーター（macOS・Apple シリコン用）をダウンロード](https://github.com/shimizudan/SaltPileApp/releases/latest/download/SaltPileApp-macOS.zip)**（約 310MB，Julia 不要）
+
+展開した `塩山シミュレーター.app` を右クリック →「開く」で起動します（署名が無いため初回のみ）。
+リリースの一覧は [Releases](https://github.com/shimizudan/SaltPileApp/releases) にあります。
+Intel Mac や Windows では，下の「実行ファイルを作る」の手順でビルドしてください。
+
 - 理論：塩山の高さ ＝ tanθ ×（ふちまでの距離）
 - シミュレーション：塩粒を 1 粒ずつ落とし，傾きが安息角を超える向きへ転がす（雪崩モデル）
 
